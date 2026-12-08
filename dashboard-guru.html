@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Guru | EDUPHYS</title>
+  <style>
+    :root{--navy:#17365d;--blue:#2563eb;--bg:#f3f6fb;--ink:#172033;--muted:#64748b;--line:#e2e8f0}
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--ink)}
+    header{background:linear-gradient(120deg,#17365d,#2563eb);color:#fff;padding:24px max(20px,calc((100% - 1180px)/2));}
+    header h1{margin:0 0 6px;font-size:25px}header p{margin:0;color:#dbeafe}
+    main{max-width:1180px;margin:24px auto;padding:0 18px}
+    .panel,.stat,.section{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 4px 16px #0f172a0a}
+    .panel{padding:22px;max-width:460px;margin:50px auto}.panel h2{margin-top:0}
+    label{display:block;font-weight:600;margin:13px 0 6px}
+    input{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:8px;font-size:15px}
+    button{border:0;border-radius:8px;padding:11px 16px;background:var(--blue);color:#fff;font-weight:700;cursor:pointer}
+    button.secondary{background:#e2e8f0;color:#1e293b}button:disabled{opacity:.6;cursor:wait}
+    .error{color:#b91c1c;margin-top:12px}.muted{color:var(--muted);font-size:14px}
+    .toolbar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:18px}
+    .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:18px 0}
+    .stat{padding:18px}.stat span{display:block;color:var(--muted);font-size:13px}.stat strong{display:block;font-size:28px;margin-top:8px}
+    .section{padding:18px;margin:16px 0;overflow:hidden}.section h2{font-size:19px;margin:0 0 14px}
+    .table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:680px;font-size:14px}
+    th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+    th{background:#f8fafc;color:#475569;font-size:12px;text-transform:uppercase;letter-spacing:.03em}
+    .empty{color:var(--muted);padding:16px 0}.hidden{display:none!important}
+    .pill{display:inline-block;padding:4px 8px;border-radius:999px;background:#eaf2ff;color:#1d4ed8;font-size:12px}
+    .top-actions{display:flex;gap:8px;align-items:center}
+    @media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat strong{font-size:23px}}
+  </style>
+</head>
+<body>
+<header>
+  <h1>EDUPHYS · Dashboard Guru</h1>
+  <p>Monitoring presensi, aktivitas belajar, LKPD, dan hasil evaluasi siswa</p>
+</header>
+
+<main>
+  <section id="loginPanel" class="panel">
+    <h2>Login Guru</h2>
+    <p class="muted">Masuk menggunakan email dan kata sandi akun guru EDUPHYS.</p>
+    <form id="loginForm">
+      <label for="email">Email guru</label>
+      <input id="email" type="email" autocomplete="username" required>
+      <label for="password">Kata sandi</label>
+      <input id="password" type="password" autocomplete="current-password" required>
+      <p><button id="loginButton" type="submit">Masuk ke Dashboard</button></p>
+      <p id="loginMessage" class="error" role="alert"></p>
+    </form>
+  </section>
+
+  <section id="dashboard" class="hidden">
+    <div class="toolbar">
+      <div>
+        <h2 style="margin:0">Ringkasan pembelajaran</h2>
+        <p id="teacherName" class="muted" style="margin:6px 0 0"></p>
+      </div>
+      <div class="top-actions">
+        <button id="refreshButton" class="secondary" type="button">Muat ulang data</button>
+        <button id="logoutButton" type="button">Keluar</button>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><span>Jumlah siswa</span><strong id="totalStudents">0</strong></div>
+      <div class="stat"><span>Catatan presensi</span><strong id="totalAttendance">0</strong></div>
+      <div class="stat"><span>Pengumpulan LKPD</span><strong id="totalLKPD">0</strong></div>
+      <div class="stat"><span>Pengerjaan tes</span><strong id="totalQuizzes">0</strong></div>
+    </div>
+
+    <p id="loadMessage" class="muted" aria-live="polite"></p>
+
+    <section class="section">
+      <h2>Daftar peserta didik</h2>
+      <div id="studentsTable" class="table-wrap"></div>
+    </section>
+    <section class="section">
+      <h2>Presensi siswa</h2>
+      <div id="attendanceTable" class="table-wrap"></div>
+    </section>
+    <section class="section">
+      <h2>Aktivitas pembelajaran</h2>
+      <div id="activitiesTable" class="table-wrap"></div>
+    </section>
+    <section class="section">
+      <h2>Pengumpulan LKPD</h2>
+      <div id="lkpdTable" class="table-wrap"></div>
+    </section>
+    <section class="section">
+      <h2>Pretest dan posttest</h2>
+      <div id="quizTable" class="table-wrap"></div>
+    </section>
+  </section>
+</main>
+<script type="module" src="dashboard-guru.js"></script>
+</body>
+</html>

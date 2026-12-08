@@ -1,0 +1,16 @@
+PETUNJUK DASHBOARD GURU EDUPHYS
+
+1. Ekstrak folder EDUPHYS dari ZIP ini.
+2. Buka folder tersebut di VS Code.
+3. File dashboard-guru.html dan dashboard-guru.js sudah diisi.
+4. Jalankan folder melalui Live Server.
+5. Buka dashboard-guru.html melalui Live Server.
+6. Masuk menggunakan email dan password akun guru Supabase yang role-nya 'teacher'.
+
+PENTING:
+- Jangan membagikan password atau service_role key.
+- Dashboard hanya mengizinkan akun yang memiliki role 'teacher' pada public.profiles.
+- Dashboard membaca data dari tabel Supabase yang telah disiapkan.
+- Tabel dashboard akan tetap kosong sampai aktivitas siswa benar-benar dikirim dari halaman LMS ke Supabase.
+- Pada versi LMS yang diperiksa, fungsi presensi, pengerjaan LKPD, dan nilai kuis masih perlu diintegrasikan dengan Supabase. Sebagian data masih disimpan di localStorage/browser. Langkah integrasi pencatatan aktivitas adalah tahap berikutnya.
+- Uji dengan akun siswa terpisah untuk memastikan akun siswa tidak dapat membuka dashboard guru.

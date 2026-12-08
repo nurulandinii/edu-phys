@@ -1,0 +1,1574 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDUPHYS | LMS Pembiasan Cahaya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- HEADER -->
+<header class="header">
+    <div class="brand">
+
+        <!-- LOGO UNSRI -->
+        <img src="images/logo-unsri.jpg"
+             alt="Logo Universitas Sriwijaya"
+             class="logo-unsri">
+
+        <div>
+            <h2>EDUPHYS</h2>
+            <p>LEARNING MANAGEMENT SYSTEM</p>
+            <p>Universitas Sriwijaya</p>
+        </div>
+
+    </div>
+
+    <div class="student">Selamat Datang, Siswa!</div>
+</header>
+
+<!-- HALAMAN LOGIN DAN REGISTRASI EDUPHYS -->
+<section id="authSection" class="auth-section">
+
+    <div class="auth-card">
+
+        <h2>EDUPHYS</h2>
+        <h3>Portal Siswa</h3>
+
+        <p>Silakan login atau daftar untuk mengikuti pembelajaran.</p>
+
+        <h3>Login Siswa</h3>
+
+        <form id="loginForm">
+
+            <label>Email</label>
+            <input type="email" id="loginEmail"
+                   placeholder="Masukkan email" required>
+
+            <label>Password</label>
+            <input type="password" id="loginPassword"
+                   placeholder="Masukkan password" required>
+
+            <button type="submit">Masuk ke EDUPHYS</button>
+
+        </form>
+
+        <hr>
+
+        <h3>Daftar Akun Siswa</h3>
+
+        <form id="registerForm">
+
+            <label>Nama Lengkap</label>
+            <input type="text" id="registerName"
+                   placeholder="Nama lengkap" required>
+
+            <label>Nomor Induk Siswa</label>
+            <input type="text" id="registerNumber"
+                   placeholder="Nomor induk siswa">
+
+            <label>Kelas</label>
+            <input type="text" id="registerClass"
+                   placeholder="Contoh: XI IPA 1" required>
+
+            <label>Email</label>
+            <input type="email" id="registerEmail"
+                   placeholder="Email aktif" required>
+
+            <label>Password</label>
+            <input type="password" id="registerPassword"
+                   minlength="8" placeholder="Minimal 8 karakter"
+                   required>
+
+            <button type="submit">Daftar Akun</button>
+
+        </form>
+
+        <p id="authMessage"></p>
+
+    </div>
+
+</section>
+
+<div class="container" id="lmsApp" style="display:none;">
+<!-- SIDEBAR -->
+<aside class="sidebar">
+    <h3>MENU PEMBELAJARAN</h3>
+    <a href="#beranda">Beranda</a>
+    <a href="#panduan">Panduan Penggunaan</a>
+    <a href="#identitas">Identitas Pembelajaran</a>
+    <a href="#pendahuluan">Pendahuluan</a>
+    <a href="#peta-konsep">Peta Konsep</a>
+    <a href="#presensi">Presensi Siswa</a>
+    <a href="#pretest">Pretest</a>
+    <a href="#materi">Materi Pembelajaran</a>
+    <a href="#video">Video Pembelajaran</a>
+    <a href="#lkpd">LKPD Interaktif</a>
+    <a href="#diskusi">Diskusi</a>
+    <a href="#evaluasi">Posttest</a>
+    <a href="#remedial">Remedial dan Pengayaan</a>
+    <a href="#ai">Umpan Balik AI</a>
+    <a href="#zoom">Pertemuan Zoom</a>
+    <a href="#glosarium">Glosarium</a>
+    <a href="#referensi">Daftar Pustaka</a>
+    <a href="#pengembang">👩‍💻 Profil Pengembang</a>
+</aside>
+
+<!-- KONTEN UTAMA -->
+<main class="content">
+
+<!-- BERANDA -->
+<section id="beranda" class="hero">
+    <p>LEARNING MANAGEMENT SYSTEM</p>
+    <h1>EDUPHYS</h1>
+    <h2>PEMBIASAN CAHAYA</h2>
+    <h3>Fisika SMA Kelas XI | Fase F</h3>
+    <p>
+        Selamat datang di EDUPHYS. Mari memahami konsep
+        pembiasan cahaya melalui materi, pengamatan,
+        eksperimen, diskusi, dan evaluasi interaktif.
+    </p>
+    <a href="#panduan" class="btn">Mulai Pembelajaran</a>
+</section>
+
+<!-- PANDUAN -->
+<section id="panduan" class="section">
+    <h2>Panduan Penggunaan LMS</h2>
+    <p>Ikuti langkah berikut untuk menggunakan EDUPHYS.</p>
+    <ol>
+        <li>Buka menu panduan untuk memahami penggunaan LMS.</li>
+        <li>Baca identitas dan tujuan pembelajaran.</li>
+        <li>Amati fenomena dan pelajari peta konsep.</li>
+        <li>Kerjakan pretest sebelum mempelajari materi.</li>
+        <li>Pelajari materi dan video pembelajaran.</li>
+        <li>Kerjakan LKPD langsung melalui halaman LMS.</li>
+        <li>Ikuti aktivitas diskusi dan analisis data.</li>
+        <li>Kerjakan posttest dan pelajari pembahasannya.</li>
+        <li>Gunakan remedial atau pengayaan sesuai kebutuhan.</li>
+    </ol>
+</section>
+
+<!-- IDENTITAS -->
+<section id="identitas" class="section">
+    <h2>Identitas Pembelajaran</h2>
+
+    <div class="identity">
+        <p><b>Mata Pelajaran:</b> Fisika</p>
+        <p><b>Materi:</b> Pembiasan Cahaya</p>
+        <p><b>Kelas:</b> XI SMA</p>
+        <p><b>Fase:</b> F</p>
+        <p><b>Institusi:</b> Universitas Sriwijaya</p>
+    </div>
+
+    <!-- CAPAIAN PEMBELAJARAN -->
+<section id="cp" class="section">
+
+    <h2>Capaian Pembelajaran (CP)</h2>
+
+    <p>
+        Memahami konsep gerak, yaitu hubungan gaya dan gerak
+        serta pemanfaatannya untuk fenomena alam, desain, atau
+        rekayasa struktur; penerapan hukum fluida dalam kehidupan
+        sehari-hari; kalor dan termodinamika serta penerapannya
+        untuk menganalisis dampak perubahan iklim; gelombang dan
+        penerapannya dalam kehidupan sehari-hari; rangkaian listrik
+        dan fenomena kemagnetan; teori dasar fisika modern dan
+        pengaruhnya terhadap perkembangan teknologi; serta teori
+        penggunaannya dalam kehidupan sehari-hari.
+    </p>
+
+</section>
+
+    <!-- TUJUAN PEMBELAJARAN -->
+<section id="tp" class="section">
+
+    <h2>Tujuan Pembelajaran (TP)</h2>
+
+    <h3>A. Ranah Afektif (Sikap)</h3>
+
+    <ol>
+        <li>
+            Melalui kegiatan berdoa sebelum dan sesudah pembelajaran,
+            murid dapat menunjukkan sikap beriman dan bertakwa kepada
+            Tuhan Yang Maha Esa dengan baik.
+        </li>
+        <li>
+            Melalui kegiatan diskusi dan eksperimen sederhana secara
+            daring, murid dapat menunjukkan sikap teliti, jujur,
+            mandiri, dan bekerja sama dalam mengamati fenomena
+            pembiasan cahaya.
+        </li>
+    </ol>
+
+    <h3>B. Ranah Kognitif (Pengetahuan)</h3>
+
+    <ol>
+        <li>
+            Melalui kegiatan berdoa sebelum dan sesudah pembelajaran,
+            murid dapat menunjukkan sikap beriman dan bertakwa kepada
+            Tuhan Yang Maha Esa dengan baik.
+        </li>
+        <li>
+            Melalui kegiatan diskusi dan eksperimen sederhana secara
+            daring, murid dapat menunjukkan sikap teliti, jujur,
+            mandiri, dan bekerja sama dalam mengamati fenomena
+            pembiasan cahaya.
+        </li>
+    </ol>
+
+    <h3>C. Ranah Psikomotorik (Keterampilan)</h3>
+
+    <ol>
+        <li>
+            Melalui kegiatan eksperimen sederhana di rumah, murid
+            mampu menggunakan alat dan bahan percobaan pembiasan
+            cahaya dengan tepat dan teliti.
+        </li>
+        <li>
+            Melalui kegiatan pengamatan dan analisis hasil percobaan,
+            murid mampu menyajikan hasil pengamatan dalam bentuk
+            tabel secara sistematis.
+        </li>
+        <li>
+            Melalui kegiatan presentasi kelompok secara daring,
+            murid mampu mengomunikasikan hasil pengamatan dan
+            analisis pembiasan cahaya dengan jelas dan percaya diri.
+        </li>
+    </ol>
+
+</section>
+
+<!-- PENDAHULUAN -->
+<section id="pendahuluan" class="section">
+    <h2>Pendahuluan</h2>
+
+    <h3>Fenomena dalam Kehidupan Sehari-hari</h3>
+    <p>
+        Pernahkah kamu memasukkan sedotan ke dalam gelas
+        berisi air? Sedotan tersebut terlihat seperti
+        bengkok pada permukaan air.
+    </p>
+
+    <h3>Kasus Pembelajaran</h3>
+    <p>
+        Seorang siswa mengamati sebuah koin di dasar gelas
+        berisi air. Koin terlihat berada pada posisi yang
+        berbeda dari posisi sebenarnya. Mengapa hal tersebut
+        dapat terjadi?
+    </p>
+
+    <h3>Pertanyaan Pemantik</h3>
+    <ol>
+        <li>Mengapa sedotan terlihat bengkok ketika berada di air?</li>
+        <li>Mengapa dasar kolam terlihat lebih dangkal?</li>
+        <li>Bagaimana arah rambat cahaya berubah ketika melewati dua medium?</li>
+    </ol>
+</section>
+
+<!-- PETA KONSEP -->
+<section id="peta-konsep" class="section">
+    <h2>Peta Konsep</h2>
+
+    <div class="concept-map">
+
+    <div class="concept-root">
+        EDUPHYS
+        <small>Learning Management System</small>
+    </div>
+
+    <div class="concept-branches">
+
+        <div class="concept-card">
+            <h3>1. Beranda</h3>
+            <p>Identitas dan pengantar pembelajaran</p>
+        </div>
+
+        <div class="concept-card">
+            <h3>2. Orientasi Masalah</h3>
+            <p>Fenomena pensil terlihat bengkok di dalam air</p>
+        </div>
+
+        <div class="concept-card">
+            <h3>3. Materi Pembelajaran</h3>
+            <p>PDF Materi Pembiasan Cahaya</p>
+
+            <div class="concept-sub">
+                <b>A. Konsep Dasar</b>
+                <p>Pengertian dan proses pembiasan cahaya</p>
+            </div>
+
+            <div class="concept-sub">
+                <b>B. Hukum Snellius</b>
+                <p>Hubungan sudut datang, sudut bias, dan indeks bias</p>
+            </div>
+
+            <div class="concept-sub">
+                <b>C. Indeks Bias</b>
+                <p>Kecepatan cahaya dalam berbagai medium</p>
+            </div>
+
+            <div class="concept-sub">
+                <b>D. Faktor Pembiasan</b>
+                <p>Medium, sudut datang, panjang gelombang, dan suhu</p>
+            </div>
+
+            <div class="concept-sub">
+                <b>E. Prisma dan Dispersi</b>
+                <p>Pembiasan cahaya dan penguraian warna</p>
+            </div>
+
+            <div class="concept-sub">
+                <b>F. Pemantulan Internal Total</b>
+                <p>Sudut kritis dan penerapan serat optik</p>
+            </div>
+
+            <div class="concept-sub">
+                <b>G. Lensa</b>
+                <p>Lensa cembung, lensa cekung, dan persamaan lensa tipis</p>
+            </div>
+
+            <div class="concept-sub">
+                <b>H. Penerapan</b>
+                <p>Pelangi, kacamata, kamera, mikroskop, dan lup</p>
+            </div>
+
+            <div class="concept-sub">
+                <b>I. Penguatan Materi</b>
+                <p>Contoh soal, pembahasan, dan rangkuman</p>
+            </div>
+        </div>
+
+        <div class="concept-card">
+            <h3>4. Video Pembelajaran</h3>
+            <p>Visualisasi fenomena pembiasan cahaya</p>
+        </div>
+
+        <div class="concept-card">
+            <h3>5. LKPD Interaktif</h3>
+            <p>Pengamatan, percobaan, analisis, dan pengerjaan soal</p>
+        </div>
+
+        <div class="concept-card">
+            <h3>6. Kuis dan Evaluasi</h3>
+            <p>Latihan soal dan evaluasi pemahaman siswa</p>
+        </div>
+
+        <div class="concept-card">
+            <h3>7. Pengumpulan Tugas</h3>
+            <p>Pengiriman jawaban LKPD dan foto hasil percobaan kepada guru</p>
+        </div>
+
+    </div>
+</div>
+</section>
+<!-- PRESENSI SISWA -->
+<section id="presensi" class="section">
+
+    <h2>Presensi Siswa</h2>
+
+    <p>
+        Silakan isi presensi sebelum mengikuti kegiatan
+        pembelajaran EDUPHYS.
+    </p>
+
+    <form id="presensiForm">
+
+        <label>Nama Lengkap</label>
+        <input type="text" id="namaPresensi"
+        placeholder="Masukkan nama lengkap" required>
+
+        <label>Kelas</label>
+        <input type="text" id="kelasPresensi"
+        placeholder="Masukkan kelas" required>
+
+        <label>Tanggal Presensi</label>
+        <input type="date" id="tanggalPresensi" required>
+
+        <label>Status Kehadiran</label>
+
+        <div class="attendance-option">
+            <label>
+                <input type="radio" name="status"
+                value="Hadir" required>
+                Hadir
+            </label>
+
+            <label>
+                <input type="radio" name="status"
+                value="Izin">
+                Izin
+            </label>
+
+            <label>
+                <input type="radio" name="status"
+                value="Sakit">
+                Sakit
+            </label>
+        </div>
+
+        <div id="alasanContainer" style="display:none;">
+
+            <label>Keterangan / Alasan</label>
+            <textarea id="alasanPresensi"
+            placeholder="Tuliskan keterangan presensi..."></textarea>
+
+        </div>
+
+        <div id="buktiContainer" style="display:none;">
+
+            <label>Unggah Surat Keterangan Sakit</label>
+
+            <p>
+                Silakan unggah bukti surat keterangan
+                sakit dalam format PDF, JPG, atau PNG.
+            </p>
+
+            <input type="file" id="buktiSakit"
+            accept=".pdf,.jpg,.jpeg,.png">
+
+        </div>
+
+        <button type="submit">
+            Kirim Presensi
+        </button>
+
+    </form>
+
+    <div id="hasilPresensi"></div>
+
+</section>
+
+<!-- PRETEST EDUPHYS -->
+<section id="pretest" class="section">
+<h2>Pretest Pembiasan Cahaya</h2>
+<p>Kerjakan 10 soal berikut sebelum mempelajari materi pembiasan cahaya.</p>
+
+<div class="quiz-question" data-answer="B" data-explanation="Pensil terlihat bengkok karena cahaya mengalami pembiasan ketika melewati air dan udara.">
+<p><b>1. Mengapa pensil dalam gelas berisi air terlihat bengkok?</b></p>
+
+<label><input type="radio" name="pre1" value="A"> A. Pemantulan</label>
+<label><input type="radio" name="pre1" value="B"> B. Pembiasan</label>
+<label><input type="radio" name="pre1" value="C"> C. Dispersi</label>
+<label><input type="radio" name="pre1" value="D"> D. Interferensi</label>
+<label><input type="radio" name="pre1" value="E"> E. Difraksi</label>
+</div>
+
+<div class="quiz-question" data-answer="A" data-explanation="Pembiasan adalah perubahan arah rambat cahaya ketika melewati dua medium berbeda.">
+<p><b>2. Pembiasan cahaya disebut juga ...</b></p>
+<label><input type="radio" name="pre2" value="A"> A. Refraksi</label>
+<label><input type="radio" name="pre2" value="B"> B. Refleksi</label>
+<label><input type="radio" name="pre2" value="C"> C. Dispersi</label>
+<label><input type="radio" name="pre2" value="D"> D. Interferensi</label>
+<label><input type="radio" name="pre2" value="E"> E. Difraksi</label>
+</div>
+
+<div class="quiz-question" data-answer="C" data-explanation="Garis normal tegak lurus terhadap permukaan batas dua medium.">
+<p><b>3. Garis normal merupakan garis yang ...</b></p>
+<label><input type="radio" name="pre3" value="A"> A. Sejajar permukaan</label>
+<label><input type="radio" name="pre3" value="B"> B. Sejajar sinar datang</label>
+<label><input type="radio" name="pre3" value="C"> C. Tegak lurus permukaan batas medium</label>
+<label><input type="radio" name="pre3" value="D"> D. Sejajar sinar bias</label>
+<label><input type="radio" name="pre3" value="E"> E. Melengkung</label>
+</div>
+
+<div class="quiz-question" data-answer="D" data-explanation="Kecepatan cahaya berkurang ketika berpindah dari udara menuju air.">
+<p><b>4. Ketika cahaya berpindah dari udara menuju air, kecepatannya ...</b></p>
+<label><input type="radio" name="pre4" value="A"> A. Bertambah</label>
+<label><input type="radio" name="pre4" value="B"> B. Tetap</label>
+<label><input type="radio" name="pre4" value="C"> C. Hilang</label>
+<label><input type="radio" name="pre4" value="D"> D. Berkurang</label>
+<label><input type="radio" name="pre4" value="E"> E. Menjadi nol</label>
+</div>
+
+<div class="quiz-question" data-answer="B" data-explanation="Hukum Snellius menjelaskan hubungan sudut datang, sudut bias, dan indeks bias.">
+<p><b>5. Hukum yang menjelaskan pembiasan cahaya adalah ...</b></p>
+<label><input type="radio" name="pre5" value="A"> A. Hukum Newton</label>
+<label><input type="radio" name="pre5" value="B"> B. Hukum Snellius</label>
+<label><input type="radio" name="pre5" value="C"> C. Hukum Ohm</label>
+<label><input type="radio" name="pre5" value="D"> D. Hukum Pascal</label>
+<label><input type="radio" name="pre5" value="E"> E. Hukum Archimedes</label>
+</div>
+
+<div class="quiz-question" data-answer="A" data-explanation="Cahaya mendekati garis normal ketika masuk dari medium kurang rapat optik ke medium lebih rapat optik.">
+<p><b>6. Cahaya dari udara menuju kaca dengan sudut datang tertentu akan ...</b></p>
+<label><input type="radio" name="pre6" value="A"> A. Mendekati garis normal</label>
+<label><input type="radio" name="pre6" value="B"> B. Menjauhi garis normal</label>
+<label><input type="radio" name="pre6" value="C"> C. Berhenti</label>
+<label><input type="radio" name="pre6" value="D"> D. Berubah menjadi bunyi</label>
+<label><input type="radio" name="pre6" value="E"> E. Selalu dipantulkan seluruhnya</label>
+</div>
+
+<div class="quiz-question" data-answer="C" data-explanation="Indeks bias menunjukkan perbandingan kecepatan cahaya di ruang hampa dengan kecepatannya dalam medium.">
+<p><b>7. Indeks bias suatu medium berkaitan dengan ...</b></p>
+<label><input type="radio" name="pre7" value="A"> A. Massa benda</label>
+<label><input type="radio" name="pre7" value="B"> B. Suhu tubuh</label>
+<label><input type="radio" name="pre7" value="C"> C. Kecepatan cahaya</label>
+<label><input type="radio" name="pre7" value="D"> D. Gaya gravitasi</label>
+<label><input type="radio" name="pre7" value="E"> E. Tekanan udara saja</label>
+</div>
+
+<div class="quiz-question" data-answer="D" data-explanation="Dispersi adalah penguraian cahaya putih menjadi berbagai warna.">
+<p><b>8. Peristiwa terurainya cahaya putih menjadi warna-warni disebut ...</b></p>
+<label><input type="radio" name="pre8" value="A"> A. Refraksi</label>
+<label><input type="radio" name="pre8" value="B"> B. Refleksi</label>
+<label><input type="radio" name="pre8" value="C"> C. Interferensi</label>
+<label><input type="radio" name="pre8" value="D"> D. Dispersi</label>
+<label><input type="radio" name="pre8" value="E"> E. Polarisasi</label>
+</div>
+
+<div class="quiz-question" data-answer="A" data-explanation="Lensa cembung bersifat mengumpulkan sinar cahaya.">
+<p><b>9. Lensa yang bersifat mengumpulkan cahaya adalah ...</b></p>
+<label><input type="radio" name="pre9" value="A"> A. Lensa cembung</label>
+<label><input type="radio" name="pre9" value="B"> B. Lensa cekung</label>
+<label><input type="radio" name="pre9" value="C"> C. Cermin datar</label>
+<label><input type="radio" name="pre9" value="D"> D. Cermin cembung</label>
+<label><input type="radio" name="pre9" value="E"> E. Prisma saja</label>
+</div>
+
+<div class="quiz-question" data-answer="E" data-explanation="Serat optik memanfaatkan pemantulan internal total.">
+<p><b>10. Teknologi yang memanfaatkan pemantulan internal total adalah ...</b></p>
+<label><input type="radio" name="pre10" value="A"> A. Termometer</label>
+<label><input type="radio" name="pre10" value="B"> B. Barometer</label>
+<label><input type="radio" name="pre10" value="C"> C. Dinamo</label>
+<label><input type="radio" name="pre10" value="D"> D. Kompas</label>
+<label><input type="radio" name="pre10" value="E"> E. Serat optik</label>
+</div>
+
+<button onclick="periksaKuis('pretest')">Kirim Jawaban Pretest</button>
+<div id="hasil-pretest" class="quiz-result"></div>
+</section>
+
+<!-- MATERI -->
+<section id="materi" class="section">
+    <h2>Materi Pembelajaran</h2>
+
+    
+<h3>Bahan Bacaan: Pembiasan Cahaya</h3>
+
+<div class="pdf-container">
+    <iframe
+    src="materi/gambar/MATERI PEMBIASAN CAHAYA.pdf"
+    width="100%"
+    height="650"
+    title="Materi Pembiasan Cahaya">
+</iframe>
+</div>
+</section>
+
+<!-- VIDEO -->
+<section id="video" class="section">
+    <h2>Video Pembelajaran</h2>
+    <div id="video-container">
+
+    <h3>Video Pembelajaran Pembiasan Cahaya</h3>
+
+    <p>
+        Simak video pembelajaran berikut untuk
+        memahami konsep pembiasan cahaya.
+    </p>
+
+    <div class="video-wrapper">
+    <iframe
+        src="https://www.youtube.com/embed/SgP_9Ws_IQQ"
+        title="Video Pembelajaran Pembiasan Cahaya"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+</div>
+</section>
+
+<!-- LKPD -->
+<section id="lkpd" class="section">
+    
+<h2>LEMBAR KERJA PESERTA DIDIK (LKPD)</h2>
+
+<h3>PENGAMATAN DAN ANALISIS PEMBIASAN CAHAYA</h3>
+
+<p>
+  Isilah seluruh aktivitas berikut berdasarkan hasil
+  pengamatan, percobaan, dan analisis pembiasan cahaya.
+</p>
+<!-- PENGATURAN DEADLINE LKPD -->
+<div class="deadline-lkpd">
+
+  <h3>DEADLINE PENGUMPULAN LKPD</h3>
+
+  <p id="info-deadline">
+    Deadline belum ditentukan oleh guru.
+  </p>
+
+  <div class="pengaturan-deadline">
+    <label for="deadline-guru">
+      Atur tanggal dan waktu pengumpulan (Guru)
+    </label>
+
+    <input
+      type="datetime-local"
+      id="deadline-guru"
+    >
+
+    <button type="button" id="btn-simpan-deadline">
+      Simpan Deadline
+    </button>
+  </div>
+
+  <p id="status-deadline"></p>
+
+</div>
+
+<hr>
+<hr>
+
+<h3>A. IDENTITAS PESERTA DIDIK</h3>
+
+<label>Nama Peserta Didik</label>
+<input type="text" name="nama" placeholder="Masukkan nama lengkap" required>
+
+<label>Kelas</label>
+<input type="text" name="kelas" placeholder="Masukkan kelas" required>
+
+<label>Kelompok</label>
+<input type="text" name="kelompok" placeholder="Masukkan kelompok">
+
+<hr>
+
+<h3>B. TUJUAN KEGIATAN</h3>
+
+<p>Setelah mengikuti kegiatan pembelajaran dan melakukan percobaan, peserta didik diharapkan mampu:</p>
+
+<ol>
+  <li>Menjelaskan konsep pembiasan cahaya.</li>
+  <li>Mengidentifikasi perubahan tampilan benda akibat pembiasan cahaya ketika melewati dua medium berbeda.</li>
+  <li>Menganalisis fenomena pembiasan cahaya berdasarkan hasil pengamatan.</li>
+  <li>Menyajikan hasil pengamatan percobaan secara sistematis dalam bentuk laporan digital.</li>
+</ol>
+
+<hr>
+
+<h3>C. ALAT DAN BAHAN</h3>
+
+<ol>
+  <li>Gelas bening.</li>
+  <li>Air.</li>
+  <li>Pensil atau sedotan.</li>
+  <li>Senter atau cahaya HP.</li>
+  <li>Penggaris.</li>
+</ol>
+
+<hr>
+
+<h3>D. PETUNJUK KEGIATAN</h3>
+
+<ol>
+  <li>Bacalah materi pembiasan cahaya yang tersedia pada LMS.</li>
+  <li>Siapkan alat dan bahan percobaan yang mudah ditemukan di rumah.</li>
+  <li>Lakukan percobaan secara mandiri sesuai langkah kerja.</li>
+  <li>Amati dan catat hasil percobaan pada tabel.</li>
+  <li>Dokumentasikan kegiatan dalam bentuk foto atau video.</li>
+  <li>Diskusikan hasil pengamatan bersama anggota kelompok sesuai arahan guru.</li>
+  <li>Kerjakan seluruh pertanyaan pada LKPD.</li>
+  <li>Kirim hasil pengerjaan melalui tombol pengumpulan LKPD.</li>
+</ol>
+
+<hr>
+
+<h3>E. ORIENTASI MASALAH</h3>
+
+<p>
+Dalam kehidupan sehari-hari, kita sering menjumpai berbagai
+fenomena alam yang tampak sederhana, namun sebenarnya memiliki
+penjelasan ilmiah yang menarik untuk dipelajari.
+Salah satu fenomena tersebut dapat kita lihat ketika sebuah
+benda dimasukkan ke dalam air.
+</p>
+
+<p>
+Misalnya, ketika sebuah pensil dimasukkan ke dalam gelas berisi
+air, pensil tersebut akan terlihat bengkok atau seolah-olah
+patah jika diamati dari samping. Padahal, jika diperhatikan
+secara langsung, pensil tersebut sebenarnya tetap lurus dan
+tidak mengalami perubahan bentuk.
+</p>
+
+<img src="materi/gambar/foto-pembiasan.jpeg"
+     alt="Percobaan pembiasan cahaya"
+     class="foto-orientasi">
+
+
+
+<p>
+Jika diamati lebih lanjut, fenomena ini terjadi karena adanya
+perbedaan medium yang dilalui oleh cahaya, yaitu udara dan air.
+Cahaya yang berasal dari pensil mengalami perubahan arah ketika
+melewati batas antara kedua medium tersebut. Perubahan arah
+cahaya ini menyebabkan posisi benda yang kita lihat tampak
+berbeda dari posisi sebenarnya.
+</p>
+
+<p>
+Peristiwa ini menunjukkan bahwa cahaya dapat mengalami
+pembelokan ketika melewati medium yang berbeda. Fenomena
+tersebut dikenal sebagai pembiasan cahaya.
+</p>
+
+<p><strong>Permasalahan:</strong></p>
+
+<ol>
+  <li>Mengapa pensil terlihat bengkok saat dimasukkan ke dalam air?</li>
+  <li>Apa yang sebenarnya terjadi pada cahaya saat melewati air?</li>
+  <li>Faktor apa yang menyebabkan cahaya dapat berubah arah?</li>
+</ol>
+
+<p><strong>Hal-hal yang perlu diamati:</strong></p>
+
+<ul>
+  <li>Perbedaan tampilan pensil sebelum dan sesudah dimasukkan ke dalam air.</li>
+  <li>Perbedaan tampilan pensil ketika diamati dari berbagai arah.</li>
+  <li>Penyebab pensil terlihat bengkok atau seolah-olah patah.</li>
+  <li>Hubungan fenomena dengan konsep pembiasan cahaya.</li>
+</ul>
+
+<hr>
+
+<h3>F. VARIABEL DAN HIPOTESIS PERCOBAAN</h3>
+
+<p><strong>Variabel bebas:</strong> Posisi atau arah pengamatan terhadap pensil.</p>
+
+<p><strong>Variabel terikat:</strong> Tampilan pensil yang diamati.</p>
+
+<p><strong>Variabel kontrol:</strong> Jenis gelas, jenis pensil, dan kondisi medium yang digunakan.</p>
+
+<label>Hipotesis</label>
+<p>Tuliskan dugaan sementara mengenai penyebab pensil terlihat bengkok ketika dimasukkan ke dalam gelas berisi air.</p>
+
+<textarea name="hipotesis" rows="4" placeholder="Tuliskan hipotesis kamu..."></textarea>
+
+<hr>
+
+<h3>G. LANGKAH KERJA</h3>
+
+<ol>
+  <li>Siapkan gelas bening, air, dan pensil atau sedotan.</li>
+  <li>Letakkan gelas di atas permukaan yang datar.</li>
+  <li>Amati pensil sebelum dimasukkan ke dalam gelas.</li>
+  <li>Isi gelas dengan air secukupnya.</li>
+  <li>Masukkan pensil atau sedotan ke dalam gelas berisi air.</li>
+  <li>Amati tampilan pensil dari arah samping.</li>
+  <li>Ubah posisi pengamatan secara perlahan.</li>
+  <li>Catat seluruh hasil pengamatan pada tabel.</li>
+  <li>Ambil foto atau video sebagai dokumentasi percobaan.</li>
+</ol>
+
+<hr>
+
+<h3>H. HASIL PENGAMATAN</h3>
+
+<p>Lengkapi tabel berikut berdasarkan hasil percobaan.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>No.</th>
+      <th>Kondisi Pengamatan</th>
+      <th>Hasil Pengamatan</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Pensil sebelum dimasukkan ke dalam air</td>
+      <td><textarea name="pengamatan1" rows="3" placeholder="Tuliskan hasil..."></textarea></td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Pensil setelah dimasukkan ke dalam air</td>
+      <td><textarea name="pengamatan2" rows="3" placeholder="Tuliskan hasil..."></textarea></td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Pensil diamati dari arah berbeda</td>
+      <td><textarea name="pengamatan3" rows="3" placeholder="Tuliskan hasil..."></textarea></td>
+    </tr>
+  </tbody>
+</table>
+
+<hr>
+
+<h3>I. DOKUMENTASI PERCOBAAN</h3>
+
+<p>Unggah foto atau video hasil percobaan yang telah dilakukan.</p>
+
+<label>Foto atau video percobaan</label>
+<input type="file" name="dokumentasi" accept="image/*,video/*" multiple>
+
+<hr>
+
+<h3>J. ANALISIS DATA</h3>
+
+<p>Jawablah pertanyaan berikut berdasarkan hasil pengamatan dan materi pembelajaran.</p>
+
+<label>1. Apa perbedaan tampilan pensil sebelum dan sesudah dimasukkan ke dalam air?</label>
+<textarea name="analisis1" rows="3" placeholder="Tuliskan jawaban..."></textarea>
+
+<label>2. Mengapa pensil terlihat bengkok atau seolah-olah patah ketika dimasukkan ke dalam air?</label>
+<textarea name="analisis2" rows="3" placeholder="Tuliskan jawaban..."></textarea>
+
+<label>3. Bagaimana hubungan perbedaan medium udara dan air dengan peristiwa pembiasan cahaya?</label>
+<textarea name="analisis3" rows="3" placeholder="Tuliskan jawaban..."></textarea>
+
+<label>4. Apa yang dimaksud dengan indeks bias dan bagaimana kaitannya dengan peristiwa pembiasan cahaya?</label>
+<textarea name="analisis4" rows="3" placeholder="Tuliskan jawaban..."></textarea>
+
+<hr>
+
+<h3>K. KESIMPULAN</h3>
+
+<p>Berdasarkan hasil percobaan, dokumentasi, dan analisis yang telah dilakukan, tuliskan kesimpulan mengenai fenomena pembiasan cahaya pada pensil yang dimasukkan ke dalam air.</p>
+
+<textarea name="kesimpulan" rows="5" placeholder="Tuliskan kesimpulan kamu..."></textarea>
+
+<hr>
+
+<h3>L. DISKUSI KELOMPOK</h3>
+
+<p>Diskusikan permasalahan berikut bersama anggota kelompok.</p>
+
+<p><strong>Mengapa dasar kolam terlihat lebih dangkal daripada kedalaman sebenarnya?</strong></p>
+
+<p>Petunjuk diskusi:</p>
+
+<ol>
+  <li>Identifikasi penyebab fenomena tersebut.</li>
+  <li>Hubungkan fenomena dengan konsep pembiasan cahaya.</li>
+  <li>Gunakan materi pembelajaran sebagai dasar penyusunan jawaban.</li>
+  <li>Tuliskan hasil diskusi kelompok.</li>
+</ol>
+
+<label>Hasil Diskusi Kelompok</label>
+<textarea name="diskusi" rows="5" placeholder="Tuliskan hasil diskusi..."></textarea>
+
+<hr>
+
+<h3>M. PRESENTASI HASIL PENYELIDIKAN</h3>
+
+<p>Setiap kelompok menyajikan hasil penyelidikan dalam bentuk slide 
+    
+    sentasi digital atau video presentasi.</p>
+
+<p>Hasil presentasi memuat:</p>
+
+<ol>
+  <li>Tujuan percobaan.</li>
+  <li>Alat dan bahan.</li>
+  <li>Hasil pengamatan.</li>
+  <li>Analisis fenomena pembiasan cahaya.</li>
+  <li>Hasil diskusi kelompok.</li>
+  <li>Kesimpulan.</li>
+</ol>
+
+<label>Unggah file presentasi kelompok</label>
+<input type="file" name="presentasi" accept=".pdf,.ppt,.pptx,.mp4">
+
+<hr>
+
+<h3>N. REFLEKSI INDIVIDU</h3>
+
+<label>1. Apa yang kamu pelajari setelah mengikuti pembelajaran pembiasan cahaya?</label>
+<textarea name="refleksi1" rows="3" placeholder="Tuliskan refleksi..."></textarea>
+
+<label>2. Bagian mana dari kegiatan pembelajaran yang paling sulit kamu pahami?</label>
+<textarea name="refleksi2" rows="3" placeholder="Tuliskan refleksi..."></textarea>
+
+<label>3. Bagaimana cara kamu mengatasi kesulitan tersebut?</label>
+<textarea name="refleksi3" rows="3" placeholder="Tuliskan refleksi..."></textarea>
+
+<hr>
+
+<p><strong>Periksa kembali jawaban sebelum mengumpulkan LKPD.</strong></p>
+
+<button type="button" id="btn-kirim-lkpd">
+  Kirim LKPD
+</button>
+
+<p id="status-lkpd"></p>
+</section>
+
+<!-- DISKUSI -->
+<section id="diskusi" class="section">
+    <h2>Diskusi Peserta Didik</h2>
+    <p>
+        Tuliskan hasil pemikiran dan diskusimu mengenai
+        fenomena pembiasan cahaya.
+    </p>
+
+    <textarea id="jawaban-diskusi"
+        placeholder="Tuliskan hasil diskusi..."></textarea>
+
+    <button type="button" onclick="kirimDiskusi()">
+        Kirim Diskusi
+    </button>
+
+    <div id="hasil-diskusi"></div>
+</section>
+
+<!-- POSTTEST -->
+<section id="posttest" class="section">
+
+    <h2>Posttest Pembiasan Cahaya</h2>
+
+    <p>
+        Kerjakan 10 soal berikut setelah mempelajari seluruh
+        materi pembiasan cahaya. Pilih satu jawaban yang
+        paling tepat pada setiap soal.
+    </p>
+
+    <form id="posttestForm">
+
+        <div class="quiz-question">
+            <p><b>1. Apa yang dimaksud dengan pembiasan cahaya?</b></p>
+            <label><input type="radio" name="p1" value="A" required> A. Perubahan arah rambat cahaya ketika melewati dua medium berbeda</label>
+            <label><input type="radio" name="p1" value="B"> B. Penguraian cahaya menjadi berbagai warna</label>
+            <label><input type="radio" name="p1" value="C"> C. Pemantulan cahaya oleh permukaan benda</label>
+            <label><input type="radio" name="p1" value="D"> D. Penghentian perambatan cahaya</label>
+            <label><input type="radio" name="p1" value="E"> E. Perubahan warna suatu benda</label>
+        </div>
+
+        <div class="quiz-question">
+            <p><b>2. Mengapa cahaya mengalami pembiasan ketika memasuki medium yang berbeda?</b></p>
+            <label><input type="radio" name="p2" value="A" required> A. Karena intensitas cahaya selalu bertambah</label>
+            <label><input type="radio" name="p2" value="B"> B. Karena kecepatan rambat cahaya mengalami perubahan</label>
+            <label><input type="radio" name="p2" value="C"> C. Karena cahaya berubah menjadi energi panas</label>
+            <label><input type="radio" name="p2" value="D"> D. Karena cahaya kehilangan seluruh energinya</label>
+            <label><input type="radio" name="p2" value="E"> E. Karena medium tidak dapat dilewati cahaya</label>
+        </div>
+
+        <div class="quiz-question">
+            <p><b>3. Garis normal pada peristiwa pembiasan cahaya merupakan garis yang ...</b></p>
+            <label><input type="radio" name="p3" value="A" required> A. Sejajar dengan permukaan medium</label>
+            <label><input type="radio" name="p3" value="B"> B. Sejajar dengan sinar datang</label>
+            <label><input type="radio" name="p3" value="C"> C. Tegak lurus terhadap permukaan batas dua medium</label>
+            <label><input type="radio" name="p3" value="D"> D. Mengikuti arah sinar bias</label>
+            <label><input type="radio" name="p3" value="E"> E. Menghubungkan dua sumber cahaya</label>
+        </div>
+
+        <div class="quiz-question">
+            <p><b>4. Cahaya merambat dari udara menuju air dengan sudut datang tertentu. Arah sinar bias akan ...</b></p>
+            <label><input type="radio" name="p4" value="A" required> A. Menjauhi garis normal</label>
+            <label><input type="radio" name="p4" value="B"> B. Mendekati garis normal</label>
+            <label><input type="radio" name="p4" value="C"> C. Sejajar dengan permukaan air</label>
+            <label><input type="radio" name="p4" value="D"> D. Kembali ke sumber cahaya</label>
+            <label><input type="radio" name="p4" value="E"> E. Tidak mengalami perubahan kecepatan</label>
+        </div>
+
+        <div class="quiz-question">
+            <p><b>5. Persamaan Hukum Snellius yang benar adalah ...</b></p>
+            <label><input type="radio" name="p5" value="A" required> A. n₁ cos i = n₂ cos r</label>
+            <label><input type="radio" name="p5" value="B"> B. n₁ sin i = n₂ sin r</label>
+            <label><input type="radio" name="p5" value="C"> C. n₁ + n₂ = i + r</label>
+            <label><input type="radio" name="p5" value="D"> D. n₁ / n₂ = i × r</label>
+            <label><input type="radio" name="p5" value="E"> E. n₁ sin r = n₂ sin i</label>
+        </div>
+
+        <div class="quiz-question">
+            <p><b>6. Kecepatan cahaya dalam suatu medium adalah 2 × 10⁸ m/s. Jika kecepatan cahaya di ruang hampa 3 × 10⁸ m/s, indeks bias medium tersebut adalah ...</b></p>
+            <label><input type="radio" name="p6" value="A" required> A. 1,0</label>
+            <label><input type="radio" name="p6" value="B"> B. 1,2</label>
+            <label><input type="radio" name="p6" value="C"> C. 1,5</label>
+            <label><input type="radio" name="p6" value="D"> D. 2,0</label>
+            <label><input type="radio" name="p6" value="E"> E. 2,5</label>
+        </div>
+
+        <div class="quiz-question">
+            <p><b>7. Jika indeks bias suatu medium semakin besar, maka kecepatan cahaya dalam medium tersebut akan ...</b></p>
+            <label><input type="radio" name="p7" value="A" required> A. Semakin besar</label>
+            <label><input type="radio" name="p7" value="B"> B. Tetap sama</label>
+            <label><input type="radio" name="p7" value="C"> C. Menjadi tidak terbatas</label>
+            <label><input type="radio" name="p7" value="D"> D. Semakin kecil</label>
+            <label><input type="radio" name="p7" value="E"> E. Selalu menjadi nol</label>
+        </div>
+
+        <div class="quiz-question">
+            <p><b>8. Pemantulan internal total dapat terjadi apabila ...</b></p>
+            <label><input type="radio" name="p8" value="A" required> A. Cahaya merambat dari medium kurang rapat ke lebih rapat</label>
+            <label><input type="radio" name="p8" value="B"> B. Sudut datang lebih kecil daripada sudut kritis</label>
+            <label><input type="radio" name="p8" value="C"> C. Cahaya datang tegak lurus permukaan</label>
+            <label><input type="radio" name="p8" value="D"> D. Cahaya merambat dalam ruang hampa</label>
+            <label><input type="radio" name="p8" value="E"> E. Cahaya dari medium lebih rapat menuju kurang rapat dengan sudut datang melebihi sudut kritis</label>
+        </div>
+
+        <div class="quiz-question">
+            <p><b>9. Lensa cembung memiliki sifat utama, yaitu ...</b></p>
+            <label><input type="radio" name="p9" value="A" required> A. Menyebarkan sinar cahaya</label>
+            <label><input type="radio" name="p9" value="B"> B. Mengumpulkan sinar cahaya</label>
+            <label><input type="radio" name="p9" value="C"> C. Memantulkan seluruh cahaya</label>
+            <label><input type="radio" name="p9" value="D"> D. Menguraikan cahaya menjadi warna</label>
+            <label><input type="radio" name="p9" value="E"> E. Menghalangi cahaya melewati lensa</label>
+        </div>
+
+        <div class="quiz-question">
+            <p><b>10. Sebuah benda berada 30 cm di depan lensa cembung dengan jarak fokus 10 cm. Berapakah jarak bayangannya?</b></p>
+            <label><input type="radio" name="p10" value="A" required> A. 5 cm</label>
+            <label><input type="radio" name="p10" value="B"> B. 10 cm</label>
+            <label><input type="radio" name="p10" value="C"> C. 15 cm</label>
+            <label><input type="radio" name="p10" value="D"> D. 20 cm</label>
+            <label><input type="radio" name="p10" value="E"> E. 30 cm</label>
+        </div>
+
+        <button type="submit">Selesai dan Lihat Nilai</button>
+
+    </form>
+
+    <div id="hasilPosttest" style="display:none; margin-top:25px;">
+    </div>
+</section>
+<!-- REMEDIAL DAN PENGAYAAN -->
+<section id="remedial" class="section">
+
+    <h2>Remedial dan Pengayaan</h2>
+
+    <p>
+        Bagian ini menyediakan kegiatan pembelajaran lanjutan
+        berdasarkan hasil evaluasi posttest. Siswa yang belum
+        mencapai ketuntasan dapat mengikuti remedial, sedangkan
+        siswa yang telah mencapai ketuntasan dapat mengikuti
+        kegiatan pengayaan.
+    </p>
+
+    <!-- REMEDIAL -->
+    <div class="identity">
+        <h3> A. Kegiatan Remedial</h3>
+
+        <p>
+            Remedial diberikan kepada siswa yang belum mencapai
+            nilai ketuntasan pada posttest. Pelajari kembali
+            materi berikut sebelum mengerjakan latihan.
+        </p>
+
+        <h4>Materi yang Perlu Dipelajari Kembali:</h4>
+
+        <ol>
+            <li>Pengertian dan proses pembiasan cahaya.</li>
+            <li>Hukum Snellius dan penerapannya.</li>
+            <li>Indeks bias berbagai medium.</li>
+            <li>Pemantulan internal total.</li>
+            <li>Pembiasan cahaya pada lensa.</li>
+        </ol>
+
+        <h4>Latihan Soal Remedial</h4>
+
+        <div class="quiz-question">
+            <p><b>1. Apa yang dimaksud dengan pembiasan cahaya?</b></p>
+            <label><input type="radio" name="r1" value="A">
+                A. Perubahan arah rambat cahaya ketika melewati dua medium berbeda
+            </label>
+            <label><input type="radio" name="r1" value="B">
+                B. Pemantulan cahaya pada cermin
+            </label>
+            <label><input type="radio" name="r1" value="C">
+                C. Penguraian cahaya putih
+            </label>
+        </div>
+
+        <div class="quiz-question">
+            <p><b>2. Jika cahaya merambat dari udara menuju air, cahaya akan ...</b></p>
+            <label><input type="radio" name="r2" value="A">
+                A. Menjauhi garis normal
+            </label>
+            <label><input type="radio" name="r2" value="B">
+                B. Mendekati garis normal
+            </label>
+            <label><input type="radio" name="r2" value="C">
+                C. Selalu dipantulkan
+            </label>
+        </div>
+
+        <div class="quiz-question">
+            <p><b>3. Hukum yang menjelaskan hubungan sudut datang dan sudut bias adalah ...</b></p>
+            <label><input type="radio" name="r3" value="A">
+                A. Hukum Newton
+            </label>
+            <label><input type="radio" name="r3" value="B">
+                B. Hukum Ohm
+            </label>
+            <label><input type="radio" name="r3" value="C">
+                C. Hukum Snellius
+            </label>
+        </div>
+
+        <div class="quiz-question">
+            <p><b>4. Jika indeks bias semakin besar, kecepatan cahaya dalam medium akan ...</b></p>
+            <label><input type="radio" name="r4" value="A">
+                A. Semakin besar
+            </label>
+            <label><input type="radio" name="r4" value="B">
+                B. Semakin kecil
+            </label>
+            <label><input type="radio" name="r4" value="C">
+                C. Tetap
+            </label>
+        </div>
+
+        <div class="quiz-question">
+            <p><b>5. Lensa yang bersifat mengumpulkan cahaya adalah ...</b></p>
+            <label><input type="radio" name="r5" value="A">
+                A. Lensa cekung
+            </label>
+            <label><input type="radio" name="r5" value="B">
+                B. Cermin datar
+            </label>
+            <label><input type="radio" name="r5" value="C">
+                C. Lensa cembung
+            </label>
+        </div>
+
+        <button type="button" onclick="periksaRemedial()">
+            Periksa Jawaban Remedial
+        </button>
+
+        <div id="hasil-remedial"></div>
+    </div>
+
+    <!-- PENGAYAAN -->
+    <div class="identity">
+        <h3>B. Kegiatan Pengayaan</h3>
+
+        <p>
+            Pengayaan diberikan kepada siswa yang telah mencapai
+            ketuntasan belajar. Kegiatan ini bertujuan memperdalam
+            pemahaman tentang penerapan pembiasan cahaya.
+        </p>
+
+        <h4>Tugas Pengayaan</h4>
+
+        <div class="quiz-question">
+            <p><b>1. Mengapa dasar kolam terlihat lebih dangkal daripada kedalaman sebenarnya?</b></p>
+            <textarea id="pengayaan1"
+            placeholder="Tuliskan penjelasanmu..."></textarea>
+        </div>
+
+        <div class="quiz-question">
+            <p><b>2. Jelaskan bagaimana lensa cembung dimanfaatkan pada kamera!</b></p>
+            <textarea id="pengayaan2"
+            placeholder="Tuliskan penjelasanmu..."></textarea>
+        </div>
+
+        <div class="quiz-question">
+            <p><b>3. Mengapa serat optik dapat menghantarkan cahaya dalam jarak jauh?</b></p>
+            <textarea id="pengayaan3"
+            placeholder="Tuliskan penjelasanmu..."></textarea>
+        </div>
+
+        <button type="button" onclick="kirimPengayaan()">
+            Kirim Tugas Pengayaan
+        </button>
+
+        <div id="hasil-pengayaan"></div>
+    </div>
+
+</section>
+<!-- UM­PAN BALIK AI EDUPHYS -->
+<section id="ai" class="section">
+
+    <h2>Umpan Balik AI</h2>
+
+    <p>
+        Fitur ini membantu siswa memahami kesalahan dalam
+        mengerjakan Pretest dan Posttest materi Pembiasan
+        Cahaya melalui bantuan kecerdasan buatan (AI).
+    </p>
+
+    <div class="ai-card">
+
+        <h3>🤖 Asisten Belajar AI EDUPHYS</h3>
+
+        <p>
+            Masukkan soal dan jawaban yang ingin kamu perbaiki.
+            AI akan memberikan petunjuk agar kamu dapat
+            menemukan jawaban yang tepat secara mandiri.
+        </p>
+
+        <label for="ai-jenis"><b>Jenis Evaluasi</b></label>
+        <select id="ai-jenis">
+            <option value="Pretest">Pretest</option>
+            <option value="Posttest">Posttest</option>
+        </select>
+
+        <label for="ai-soal"><b>Soal yang ingin diperbaiki</b></label>
+        <textarea id="ai-soal"
+            placeholder="Tuliskan soal yang kamu jawab salah..."></textarea>
+
+        <label for="ai-jawaban"><b>Jawaban kamu sebelumnya</b></label>
+        <textarea id="ai-jawaban"
+            placeholder="Tuliskan jawaban kamu sebelumnya..."></textarea>
+
+        <button type="button" onclick="mintaPetunjukAI()">
+            🤖 Bantu Saya dengan AI
+        </button>
+
+        <div id="ai-loading" style="display:none;">
+            AI sedang menganalisis jawaban kamu...
+        </div>
+
+        <div id="ai-hasil" class="ai-hasil"
+             style="display:none;">
+        </div>
+
+        <div id="ai-ulangan" style="display:none;">
+
+            <h4>✍️ Coba Jawab Kembali</h4>
+
+            <textarea id="ai-jawaban-ulang"
+                placeholder="Tuliskan jawaban perbaikan kamu..."></textarea>
+
+            <button type="button" onclick="periksaJawabanUlang()">
+                Periksa Jawaban Saya
+            </button>
+
+            <div id="ai-hasil-ulangan"></div>
+
+        </div>
+
+    </div>
+</section>
+<!-- PERTEMUAN ZOOM -->
+<section id="zoom" class="section">
+
+    <h2>Pertemuan Zoom</h2>
+
+    <p>
+        Halaman ini digunakan untuk mengikuti pembelajaran
+        daring melalui Zoom bersama guru. Siswa diharapkan
+        mengikuti pertemuan sesuai jadwal yang telah ditentukan.
+    </p>
+
+    <div class="zoom-card">
+
+        <h3>📹 Pertemuan Virtual EDUPHYS</h3>
+
+        <p><b>Materi:</b> Pembiasan Cahaya</p>
+
+        <p><b>Topik Pertemuan:</b> Diskusi dan Penguatan Materi Pembiasan Cahaya</p>
+
+        <p><b>Hari/Tanggal:</b> [Isi sesuai jadwal guru]</p>
+
+        <p><b>Waktu:</b> [Isi jam pertemuan]</p>
+
+        <p><b>Platform:</b> Zoom Meeting</p>
+
+        <hr>
+
+        <h4>Agenda Pertemuan</h4>
+
+        <ol>
+            <li>Pembukaan dan presensi siswa.</li>
+            <li>Penjelasan kembali konsep pembiasan cahaya.</li>
+            <li>Diskusi Hukum Snellius dan indeks bias.</li>
+            <li>Pembahasan contoh soal pembiasan cahaya dan lensa.</li>
+            <li>Sesi tanya jawab bersama guru.</li>
+            <li>Penutup dan kesimpulan pembelajaran.</li>
+        </ol>
+
+        <div class="zoom-button">
+            <a href="MASUKKAN_LINK_ZOOM" target="_self">
+    🎥 Gabung Pertemuan Zoom
+</a>
+        </div>
+
+        <p class="zoom-note">
+            Catatan: Silakan bergabung sesuai jadwal yang
+            telah ditentukan oleh guru.
+        </p>
+
+    </div>
+
+</section>
+<!-- GLOSARIUM -->
+<section id="glosarium" class="section">
+
+    <h2>Glosarium</h2>
+
+    <p>
+        Glosarium ini berisi kumpulan istilah penting
+        yang digunakan dalam materi pembiasan cahaya
+        untuk membantu murid memahami konsep Fisika.
+    </p>
+
+    <div class="glossary-item">
+        <h3>1. Cahaya</h3>
+        <p>
+            Energi berupa gelombang elektromagnetik
+            yang dapat merambat dan memungkinkan manusia
+            melihat benda.
+        </p>
+    </div>
+
+    <div class="glossary-item">
+        <h3>2. Pembiasan Cahaya (Refraksi)</h3>
+        <p>
+            Perubahan arah rambat cahaya ketika melewati
+            dua medium berbeda akibat perubahan kecepatan
+            rambat cahaya.
+        </p>
+    </div>
+
+    <div class="glossary-item">
+        <h3>3. Medium</h3>
+        <p>
+            Zat atau bahan yang menjadi tempat
+            perambatan cahaya, seperti udara, air,
+            dan kaca.
+        </p>
+    </div>
+
+    <div class="glossary-item">
+        <h3>4. Sinar Datang</h3>
+        <p>
+            Sinar cahaya yang menuju permukaan batas
+            antara dua medium.
+        </p>
+    </div>
+
+    <div class="glossary-item">
+        <h3>5. Sinar Bias</h3>
+        <p>
+            Sinar cahaya yang mengalami perubahan arah
+            setelah melewati batas dua medium.
+        </p>
+    </div>
+
+    <div class="glossary-item">
+        <h3>6. Garis Normal</h3>
+        <p>
+            Garis khayal yang tegak lurus terhadap
+            permukaan batas antara dua medium pada
+            titik jatuhnya sinar.
+        </p>
+    </div>
+
+    <div class="glossary-item">
+        <h3>7. Sudut Datang</h3>
+        <p>
+            Sudut yang dibentuk antara sinar datang
+            dengan garis normal.
+        </p>
+    </div>
+
+    <div class="glossary-item">
+        <h3>8. Sudut Bias</h3>
+        <p>
+            Sudut yang dibentuk antara sinar bias
+            dengan garis normal.
+        </p>
+    </div>
+
+    <div class="glossary-item">
+        <h3>9. Indeks Bias</h3>
+        <p>
+            Besaran yang menunjukkan perbandingan
+            kecepatan cahaya di ruang hampa dengan
+            kecepatan cahaya dalam suatu medium.
+        </p>
+    </div>
+
+    <div class="glossary-item">
+        <h3>10. Hukum Snellius</h3>
+        <p>
+            Hukum yang menjelaskan hubungan antara
+            sudut datang, sudut bias, dan indeks bias
+            dua medium.
+        </p>
+    </div>
+
+    <div class="glossary-item">
+        <h3>11. Dispersi</h3>
+        <p>
+            Peristiwa penguraian cahaya putih menjadi
+            berbagai warna, seperti yang terjadi
+            ketika cahaya melewati prisma.
+        </p>
+    </div>
+
+    <div class="glossary-item">
+        <h3>12. Lensa Cembung</h3>
+        <p>
+            Lensa yang bagian tengahnya lebih tebal
+            daripada bagian tepinya dan bersifat
+            mengumpulkan sinar cahaya.
+        </p>
+    </div>
+
+    <div class="glossary-item">
+        <h3>13. Lensa Cekung</h3>
+        <p>
+            Lensa yang bagian tengahnya lebih tipis
+            daripada bagian tepinya dan bersifat
+            menyebarkan sinar cahaya.
+        </p>
+    </div>
+
+    <div class="glossary-item">
+        <h3>14. Titik Fokus</h3>
+        <p>
+            Titik tempat berkumpulnya sinar-sinar
+            sejajar setelah melewati lensa cembung,
+            atau titik asal sinar-sinar pada lensa cekung.
+        </p>
+    </div>
+
+    <div class="glossary-item">
+        <h3>15. Pemantulan Internal Total</h3>
+        <p>
+            Peristiwa pemantulan seluruh cahaya kembali
+            ke medium asal ketika cahaya bergerak dari
+            medium lebih rapat optik ke medium kurang
+            rapat optik dengan sudut datang melebihi
+            sudut kritis.
+        </p>
+    </div>
+
+    <div class="glossary-item">
+        <h3>16. Serat Optik</h3>
+        <p>
+            Teknologi berupa serat transparan yang
+            memanfaatkan pemantulan internal total
+            untuk menghantarkan cahaya dan informasi.
+        </p>
+    </div>
+
+</section>
+<!-- DAFTAR PUSTAKA -->
+<section id="referensi" class="section">
+
+    <h2>Daftar Pustaka</h2>
+
+    <p>
+        Referensi yang digunakan dalam penyusunan materi
+        pembelajaran Pembiasan Cahaya pada LMS EDUPHYS.
+    </p>
+
+    <div class="daftar-pustaka">
+
+        <p>
+            Aprianti, R., Nadiyyah, K., Gusti, V. Y. K., &amp;
+            Herliana, F. (2023). The development of physics
+            e-module CTL-based for reflection and refraction
+            of light topic. <i>Jurnal Penelitian dan
+            Pengembangan Pendidikan Fisika, 9</i>(1), 23–32.
+        </p>
+
+        <p>
+            Dinçer, S. (2025). Coordinating multiple
+            representations in a hybrid real–virtual laboratory:
+            Students’ strategies in learning light reflection
+            and refraction. <i>Journal of Turkish Science
+            Education, 22</i>(4), 703–723.
+        </p>
+
+        <p>
+            Fliegauf, K., Sebald, J., Veith, J. M., Spiecker, H.,
+            &amp; Bitzenbauer, P. (2022). Improving early optics
+            instruction using a phenomenological approach:
+            A field study. <i>Optics, 3</i>(4).
+        </p>
+
+        <p>
+            Mas’ulah, N. F., Wiraputra, J., &amp; Setiaji, B.
+            (2023). Improving students' concept understanding
+            of lens refraction material by using STEM-based
+            e-modules: A feasibility test.
+            <i>Berkala Ilmiah Pendidikan Fisika, 11</i>(3),
+            402–416.
+        </p>
+
+        <p>
+            Retnani, D. R., Royani, R., Beccles, C., &amp;
+            Afras, A. (2024). Improving science learning
+            outcomes on light and optical instruments through
+            visual methods in junior high schools.
+            <i>Schrödinger: Journal of Physics Education,
+            5</i>(1), 32–38.
+        </p>
+
+        <p>
+            Urone, P. P., &amp; Hinrichs, R. (2022).
+            <i>College physics 2e.</i>
+        </p>
+
+    </div>
+</section>
+
+</main>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>EDUPHYS © 2026 | Universitas Sriwijaya</p>
+    <p>Learning Management System - Pembiasan Cahaya</p>
+</footer>
+<!-- PROFIL PENGEMBANG -->
+<section class="section" id="pengembang">
+
+    <h2>Profil Pengembang</h2>
+
+    <div class="developer-profile">
+
+        <img src="images/foto-pengembang.jpg"
+             alt="Foto Pengembang EDUPHYS"
+             class="developer-photo">
+
+        <div class="developer-info">
+            <span class="developer-label">
+                PENGEMBANG LMS EDUPHYS
+            </span>
+
+            <h3>Nurul Andini</h3>
+
+<p class="developer-study">
+    Mahasiswa Program Studi Pendidikan Fisika
+</p>
+
+<p>
+    Universitas Sriwijaya
+</p>
+
+<p>
+    Pengembang media pembelajaran digital EDUPHYS
+    berbasis Learning Management System (LMS).
+</p>
+
+            <p>
+                Pengembang media pembelajaran digital
+                EDUPHYS berbasis Learning Management System
+                untuk mendukung pembelajaran Fisika.
+            </p>
+
+            <div class="university">
+                Universitas Sriwijaya
+            </div>
+        </div>
+
+    </div>
+
+    <div class="lecturer-section">
+
+        <h3>Dosen Pembimbing</h3>
+
+        <div class="lecturer-card">
+            <h4>Dr. Ketang Wiyono, S.Pd., M.Pd.</h4>
+        </div>
+
+        <div class="lecturer-card">
+            <h4>Evelina Astra Patriot, S.Pd., M.Pd.</h4>
+        </div>
+
+        <div class="lecturer-card">
+            <h4>Dr. Frendi Ihwan Syamsudin, S.Pd., M.Pd.</h4>
+        </div>
+
+    </div>
+</section>
+<script src="script.js"></script>
+<script type="module" src="supabase-client.js"></script>
+</body>
+</html>
